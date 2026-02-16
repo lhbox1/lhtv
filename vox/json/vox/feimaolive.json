@@ -1,0 +1,10 @@
+[
+    {
+        "name": "局域IPTV",
+        "url": "http://192.168.15.1:9999/tv.m3u"
+    },
+    {
+        "name": "视频推送",
+        "url": "http://192.168.15.1:9999/视频推送.txt&&&https://i1.mcobj.com//uploads//20220514_627f51cdc2e2f.png?para=1920x1080"
+    }
+]
