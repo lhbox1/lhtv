@@ -980,15 +980,6 @@
 			"ext": "./json/aa_xbpq/VS影视.json"
 		},
 		{
-			"key": "商店",
-			"name": "🤡商店┃更新",
-			"type": 3,
-			"api": "csp_Market",
-			"searchable": 0,
-			"changeable": 0,
-			"ext": "http://rihou.cc:88/json/market.json"
-		},
-		{
 			"key": "二小网盘",
 			"name": "🤬二小┃网盘",
 			"type": 3,
