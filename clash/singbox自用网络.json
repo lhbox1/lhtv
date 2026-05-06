@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "09888888.xyz",
+        "yaohuo.me",
+        "shouji.sogou.com",
+        "nbsedu.com",
+        "09666666.xyz",
+        "gying.net",
+        "ntp1.aliyun.com",
+
+
+
+
+        "cf.090227.xyz"],
+      "domain_keyword": [
+        "09888888",
+
+
+
+
+
+        "09666666"]
+    }
+  ]
+}
