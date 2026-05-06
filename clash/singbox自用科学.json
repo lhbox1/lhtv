@@ -1,0 +1,34 @@
+{
+  "version": 2,
+  "rules": [
+    {
+      "domain_suffix": [
+        "immortalwrt.org",
+        "im30app.com",
+        "qichiyu.com",
+        "aktv.top",
+        "missav.ai",
+        "ip-ddns.com",
+        "browserleaks.com",
+        "ip.sb",
+
+
+
+
+
+
+
+
+
+        "workers.dev"],
+      "domain_keyword": [
+        "surrit",
+
+
+
+
+
+        "surrit.com"]
+    }
+  ]
+}
