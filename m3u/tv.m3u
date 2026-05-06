@@ -1,4 +1,4 @@
-#EXTM3U x-tvg-url="https://epg.09888888.xyz"
+#EXTM3U x-tvg-url="https://epg.zsdc.eu.org/t.xml"
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://tv.09888888.xyz/logo/CCTV1.png" group-title="央视",CCTV-1高清
 http://guany.myds.me:25852/udp/233.50.200.99:5140
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://tv.09888888.xyz/logo/CCTV1.png" group-title="央视",CCTV-1高清
