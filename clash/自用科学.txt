@@ -31,7 +31,8 @@ DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,glados-config.com
 DOMAIN-SUFFIX,sd.sduc.site
 DOMAIN-SUFFIX,shandian.blog
-DOMAIN-SUFFIX,xn--vcsx1ip8b8w4i.com #观影
+DOMAIN-SUFFIX,xn--vcsx1ip8b8w4i.com
+
 
 
 
