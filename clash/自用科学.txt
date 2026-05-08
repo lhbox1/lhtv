@@ -18,20 +18,19 @@ DOMAIN-SUFFIX,im30app.com
 DOMAIN-SUFFIX,ipcheck.ing
 DOMAIN-SUFFIX,xn--ngstr-lra8j.com
 DOMAIN-SUFFIX,services.googleapis.cn
-DOMAIN-SUFFIX,aktv.top
 DOMAIN-SUFFIX,189989.xyz
 DOMAIN-SUFFIX,qinggejiaofu.top
 DOMAIN-SUFFIX,workers.dev
 DOMAIN-SUFFIX,qichiyu.com
 DOMAIN-SUFFIX,fr0307a.art
-DOMAIN-SUFFIX,missav.ws
 #  DOMAIN-SUFFIX,09666666.xyz
 DOMAIN-SUFFIX,ip-ddns.com
 DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,glados-config.com
 DOMAIN-SUFFIX,sd.sduc.site
 DOMAIN-SUFFIX,shandian.blog
-DOMAIN-SUFFIX,xn--vcsx1ip8b8w4i.com
+
+DOMAIN-KEYWORD,xn--vcsx1ip8b8w4i
 
 
 
