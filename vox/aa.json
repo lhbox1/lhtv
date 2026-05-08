@@ -410,23 +410,6 @@
 			"类型": "短剧"
 		},
 		{
-			"key": "Youtube",
-			"name": "🎈Youtube",
-			"type": 3,
-			"api": "csp_Youtube",
-			"searchable": 1,
-			"changeable": 1,
-			"jar": "./zhenxin/custom_spider.jar",
-			"style": {
-				"type": "rect",
-				"ratio": 1.433
-			},
-			"ext": {
-				"commonConfig": "./zhenxin/json/peizhi.json",
-				"json": "./zhenxin/json/youtube.json"
-			}
-		},
-		{
 			"key": "直播转点播",
 			"name": "🐼️电视┃直播",
 			"type": 3,
