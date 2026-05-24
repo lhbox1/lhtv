@@ -3,6 +3,9 @@ DOMAIN-SUFFIX,umeng.com
 DOMAIN-SUFFIX,mt2.cn
 DOMAIN-SUFFIX,launcher.TCLoudfamily.com
 DOMAIN-SUFFIX,update.cedock.com
+
+
+DOMAIN-SUFFIX,youku.com
 ##TCL广告拦截
 DOMAIN-SUFFIX,android.com
 DOMAIN-SUFFIX,cedock.com
