@@ -1,4 +1,10 @@
 ###
+# 代理补充列表
+DOMAIN-SUFFIX,09888888.xyz
+DOMAIN-SUFFIX,09666666.xyz
+
+
+##
 DOMAIN-SUFFIX,ntp1.aliyun.com
 DOMAIN-SUFFIX,ntp.tencent.com
 DOMAIN-SUFFIX,ntp.ntsc.ac.cn
@@ -12,14 +18,15 @@ DOMAIN-SUFFIX,gying.net
 DOMAIN-SUFFIX,right.com.cn
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-KEYWORD,ikuuu
-DOMAIN-SUFFIX,09888888.xyz
-DOMAIN-SUFFIX,09666666.xyz
+
 DOMAIN-SUFFIX,downloads.immortalwrt.org
 DOMAIN-SUFFIX,fmao.shop
 DOMAIN-SUFFIX,woog.nxog.eu.org
 DOMAIN-SUFFIX,mihdr.top
 DOMAIN-SUFFIX,muou.site
-DOMAIN-SUFFIX,xxooo.cf/
+DOMAIN-SUFFIX,xxooo.cf
+DOMAIN-SUFFIX,miguvideo.com
+
 
 
 
