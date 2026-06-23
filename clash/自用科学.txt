@@ -24,7 +24,7 @@ DOMAIN-SUFFIX,qinggejiaofu.top
 DOMAIN-SUFFIX,workers.dev
 DOMAIN-SUFFIX,qichiyu.com
 DOMAIN-SUFFIX,fr0307a.art
-#  DOMAIN-SUFFIX,09666666.xyz
+
 DOMAIN-SUFFIX,ip-ddns.com
 DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,glados-config.com
