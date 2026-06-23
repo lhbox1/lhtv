@@ -28,9 +28,7 @@ DOMAIN-SUFFIX,fr0307a.art
 DOMAIN-SUFFIX,ip-ddns.com
 DOMAIN-SUFFIX,ip.sb
 DOMAIN-SUFFIX,glados-config.com
-DOMAIN-SUFFIX,sd.sduc.site
-DOMAIN-SUFFIX,shandian.blog
-DOMAIN-KEYWORD,xn--
+
 DOMAIN-KEYWORD,xn--vcsx1ip8b8w4i
 
 DOMAIN-KEYWORD,ddys.pro
