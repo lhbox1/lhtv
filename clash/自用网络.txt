@@ -1,7 +1,7 @@
 ###
 # 代理补充列表
-DOMAIN-KEYWORD,09888888
-DOMAIN-KEYWORD,09666666
+# DOMAIN-KEYWORD,09888888
+# DOMAIN-KEYWORD,09666666
 
 
 ##
@@ -27,26 +27,6 @@ DOMAIN-SUFFIX,muou.site
 DOMAIN-SUFFIX,xxooo.cf
 DOMAIN-SUFFIX,miguvideo.com
 
-DOMAIN-SUFFIX,doubao.com
-DOMAIN-SUFFIX,volces.com
-DOMAIN-SUFFIX,volcengine.com
-DOMAIN-SUFFIX,douyin.com
-DOMAIN-SUFFIX,douyincdn.com
-DOMAIN-SUFFIX,douyinpic.com
-DOMAIN-SUFFIX,douyinstatic.com
-DOMAIN-SUFFIX,douyinliving.com
-DOMAIN-SUFFIX,amemv.com
-DOMAIN-SUFFIX,snssdk.com
-DOMAIN-SUFFIX,byteimg.com
-DOMAIN-SUFFIX,pstatp.com
-DOMAIN-SUFFIX,ixigua.com
-DOMAIN-SUFFIX,toutiao.com
-DOMAIN-SUFFIX,bytedance.com
-DOMAIN-SUFFIX,xiaohongshu.com
-DOMAIN-SUFFIX,xhscdn.com
-DOMAIN-SUFFIX,xhscdn.net
-DOMAIN-SUFFIX,xhslink.com
-DOMAIN-SUFFIX,xhsimg.com
 
 
 
