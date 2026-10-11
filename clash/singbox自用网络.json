@@ -1,26 +1,40 @@
 {
-  "version": 2,
+  "version": 4,
   "rules": [
     {
+      "ip_cidr": [
+        "104.26.0.56/32"
+      ],
       "domain_suffix": [
         "yaohuo.me",
         "shouji.sogou.com",
         "nbsedu.com",
+        "lh.09888888.xyz",
+        "gh.09888888.xyz",
+        
+        "feimo.fun",
+        "zhizhen8.click",
+        "woog.nxog.eu.org",
+        "woggpan.xxooo.cf",
+        '888484.xyz',
+        "qwmkv.com",
+        "sidhub.cc",
+        "wn4k.com",
+        "qsxy.top",
+        'hongguoduanju.com',
+        '2xiaopan.one',
+        'api.cloudflare.com',
+        
+        
+        "whbjswh.com",
         "ntp1.aliyun.com",
         "cloudflare-ech.com",
-
-
-
-
-        "cf.090227.xyz"],
+        "cf.090227.xyz"
+      ],
       "domain_keyword": [
         "baidu",
-
-
-
-
-
-        "cctv"]
+        "cctv"
+      ]
     }
   ]
 }
