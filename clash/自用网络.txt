@@ -14,8 +14,30 @@ DOMAIN-SUFFIX,moeyy.xyz
 DOMAIN-SUFFIX,nbsedu.com
 DOMAIN-SUFFIX,qingze-quick.top
 DOMAIN-SUFFIX,shouji.sogou.com
-DOMAIN-SUFFIX,gying.net
+DOMAIN-SUFFIX,lh.09888888.xyz
 DOMAIN-SUFFIX,right.com.cn
+
+
+
+DOMAIN-SUFFIX,nbsedu.com
+DOMAIN-SUFFIX,lh.09888888.xyz
+DOMAIN-SUFFIX,gh.09888888.xyz
+DOMAIN-SUFFIX,feimo.fun
+DOMAIN-SUFFIX,zhizhen8.click
+DOMAIN-SUFFIX,woog.nxog.eu.org
+DOMAIN-SUFFIX,woggpan.xxooo.cf
+DOMAIN-SUFFIX,888484.xyz
+DOMAIN-SUFFIX,qwmkv.com
+DOMAIN-SUFFIX,sidhub.cc
+DOMAIN-SUFFIX,wn4k.com
+DOMAIN-SUFFIX,qsxy.top
+DOMAIN-SUFFIX,hongguoduanju.com
+DOMAIN-SUFFIX,2xiaopan.one
+DOMAIN-SUFFIX,whbjswh.com
+
+DOMAIN-SUFFIX,api.cloudflare.com
+
+
 
 DOMAIN-KEYWORD,ikuuu
 
