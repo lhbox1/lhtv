@@ -1,0 +1,49 @@
+{
+  "rules": [
+    {
+      "domain_suffix": [
+        "cibn.cc",
+        "umeng.com",
+        "launcher.TCLoudfamily.com",
+        "update.cedock.com",
+        "android.com",
+        "cedock.com",
+        "duokanbox.com",
+        "edu.cn",
+        "getpush.com",
+        "huan.tv",
+        "huantest.com",
+        "leiniao.com",
+        "my7v.com",
+        "tcloudfamily.com",
+        "tclking.com",
+        "xiaomor.com",
+        "hpplay.cn",
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        "mt2.cn"
+      ],
+      "domain_keyword": [
+        "getui"
+      ]
+      
+      
+      
+      
+    }
+  ],
+  "version": 3
+}
