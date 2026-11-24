@@ -1,8 +1,8 @@
 {
-    "remote" : 1,
+    "remote" : 0,
        "remote_path" : "https://tv.09888888.xyz/tvbox/vox"
 }
 
 
-
+//本地配置   "remote" : 0,
 //远程配置   "remote" : 2,
