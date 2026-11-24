@@ -29,25 +29,46 @@
     "share_id": "selfguangya",
     "share_type":"guangya"
   },
+  
+  
+  
+  
   {
-    "share_index": "豆瓣",
-    "share_name": "TOP250电影_1.67TB",
-    "share_id": "swz93883nhj",
-    "share_pwd": "sa53",
-    "share_type": "115"
+    "share_index": "夸克分享",
+    "share_name": "挺",
+    "share_id": "ac2bfb5df9ee",
+    "share_type":"quark"
   },
   {
-    "share_index": "115ADE小组",
-    "share_name": "ADE小组DIY双语特效字幕共收集34部",
-    "share_id": "swsxnqs330k",
-    "share_pwd": "WENG",
-    "share_type": "115"
+    "share_index": "夸克分享",
+    "share_name": "吞噬星空",
+    "share_id": "d3a8d1ac7f88",
+    "share_type":"quark"
+  },
+  
+  {
+    "share_index": "百度分享",
+    "share_name": "仙逆",
+    "share_id": "15fkqCppcbu1rn3deriDvHw",
+    "share_pwd": "erpe",
+    "share_type": "baidu"
   },
   {
-    "share_index":"115电视剧",
-    "share_name": "115-国产剧1",
-    "share_id": "swn2dzn3zx1",
-    "share_pwd":"d994",
-    "share_type":"115"
+    "share_index": "百度分享",
+    "share_name": "斗破苍穹",
+    "share_id": "1z9XphVoyK2MGApO9jdeiOA",
+    "share_pwd": "f73d",
+    "share_type": "baidu"
+  },
+  
+  
+  
+  
+  {
+    "share_index": "百度分享",
+    "share_name": "凡人修仙传",
+    "share_id": "13BsGKvIveqpc40_5uvs3Bg",
+    "share_pwd": "4lc6",
+    "share_type": "baidu"
   }
 ]
