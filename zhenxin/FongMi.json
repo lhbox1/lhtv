@@ -14,7 +14,7 @@
       "switchable": 0,
       "ext": {
         "siteUrl": "https://1.star2.cn/",
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     {
@@ -25,7 +25,7 @@
       "searchable": 0,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     
@@ -42,7 +42,7 @@
       "filterable": 0,
       "switchable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
 		"share": "./网盘集合.json"
         
       }
@@ -58,7 +58,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
         "siteUrl": "https://123.666291.xyz/",
         "filter": "./json/wogg.json"
       }
@@ -72,7 +72,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
         "siteUrl": "https://tv.214521.xyz",
         "filter": "./json/wogg.json"
       }
@@ -85,7 +85,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
         "siteUrl": [
           "https://www.hjzhencai.top/"
         ]
@@ -103,7 +103,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
         "siteUrl": "https://www.mmpanpan.site",
         "filter": "./json/wogg.json"
       }
@@ -116,7 +116,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
         "siteUrl": "https://woog.430520.xyz",
         "filter": "./json/wogg.json"
       }
@@ -129,7 +129,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
         "siteUrl": "https://woggpan.333232.xyz/",
         "filter": "./json/wogg.json"
       }
@@ -146,7 +146,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
 		"siteUrl": "http://xhban.xyz",
         "filter": "./json/wogg.json"
       }
@@ -159,7 +159,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
         "siteUrl": "http://xsayang.fun",
         "filter": "./json/wogg.json"
       }
@@ -172,7 +172,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
         "siteUrl": "http://shandian.blog",
         "filter": "./json/wogg.json"
       }
@@ -187,7 +187,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     
@@ -201,7 +201,7 @@
       "switchable": 0,
       "ext": {
         "siteUrl": "https://sidhub.cc/",
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     {
@@ -216,7 +216,7 @@
         "siteUrl": "https://www.qwmkv.com",
         
         //
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     
@@ -229,7 +229,7 @@
       "searchable": 0,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     {
@@ -243,7 +243,7 @@
       "changeable": 1,
       "ext": {
         "site": "https://www.ksnnhbj.com",
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     {
@@ -267,7 +267,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     {
@@ -279,7 +279,7 @@
       "filterable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     
@@ -292,7 +292,7 @@
       "quickSearch": 0,
       "filterable": 1,
       "ext": {
-        "commonConfig": "./peizhi.json",
+        "commonConfig": "./json/peizhi.json",
         "json": "./json/bilibili.json",
         "cookie": ""
       }
@@ -310,7 +310,7 @@
       },
       "ext": {
         "json": "./json/youtube.json",
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     {
@@ -327,7 +327,7 @@
       "ext": {
         "json": "./json/bilibili.json",
         "cookie": "",
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     
@@ -348,7 +348,7 @@
           "exclude": ["预告", "花絮"]
         },
         "checkEnabled": true,
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     
@@ -366,7 +366,7 @@
       "searchable": 1,
       "changeable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     
@@ -381,7 +381,7 @@
       "filterable": 0,
       "switchable": 0,
       "ext": {
-        "commonConfig": "./peizhi.json"
+        "commonConfig": "./json/peizhi.json"
       }
     },
     {
