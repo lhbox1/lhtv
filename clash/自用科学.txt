@@ -9,6 +9,8 @@ DOMAIN-SUFFIX,ippure.com
 # 域名关键字匹配
 DOMAIN-KEYWORD,1e100
 
+IP-CIDR,9.9.9.9/32
+
 # 国外代理
 DOMAIN-SUFFIX,surrit.com
 DOMAIN-SUFFIX,ipleak.net
@@ -36,6 +38,29 @@ DOMAIN-KEYWORD,ddys.pro
 
 
 
+# 1. 精确匹配域名 (DOMAIN)
+DOMAIN,raw.githubusercontent.com
+DOMAIN,www.histar.tv
+
+# 2. 后缀匹配域名 (DOMAIN-SUFFIX) - 适用于完整主域名及带有具体前缀的域名
+DOMAIN-SUFFIX,googlevideo.com
+DOMAIN-SUFFIX,cdn.v82u1l.com
+DOMAIN-SUFFIX,cdn.iz8qkg.com
+DOMAIN-SUFFIX,cdn.kin6c1.com
+DOMAIN-SUFFIX,stream-link.org
+DOMAIN-SUFFIX,hinet.net
+DOMAIN-SUFFIX,koyeb.app
+DOMAIN-SUFFIX,c.biggggg.com
+DOMAIN-SUFFIX,c.olddddd.com
+DOMAIN-SUFFIX,haiwaikan.com
+DOMAIN-SUFFIX,youtube.com
+DOMAIN-SUFFIX,uhibo.com
+DOMAIN-SUFFIX,t4tv.hz.cz
+
+# 3. 关键字匹配 (DOMAIN-KEYWORD) - 适用于前后带通配符/不确定域名的词
+DOMAIN-KEYWORD,boku
+DOMAIN-KEYWORD,nivod
+DOMAIN-KEYWORD,ulivetv
 
 
 
