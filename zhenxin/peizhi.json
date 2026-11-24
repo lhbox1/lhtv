@@ -1,0 +1,45 @@
+{
+  
+  // "services":"./json/services.json",
+  
+  "panOrder": "quark|dp|p123|ali|uc|ty|yd|guangya###原畫",
+  
+  //"panOrder": "quark|dp|p123|ali|ty|yd|uc|115|guangya|xunlei###原畫|普畫",
+  
+  //原畫|普畫",
+  
+ "baiduCookie":"",
+ 
+ 
+ 
+ 
+   
+  "aliToken": "",
+  "quarkCookie": "",
+  "ucCookie": "",
+  "ucUt": "",
+  
+  "115Cookie": "",
+  
+  
+  "pwdRb115": "",        //115 删除码
+  
+  "goServerUrl": "http://127.0.0.1:9966",
+  
+  
+  "ydAuth": "",//请求头中authorization 取basic 后面的值
+  
+  
+  "tyAuth": "",//账号|密码
+  "p123Auth":"",//账号|密码
+  
+  "proxy": "",
+    
+ // "proxy": "socks5://192.168.15.99:7891",//开N1 openclash使用默认代理端口 留空则不使用代理 或者使用外置代理:socks5://192.168.15.1:1070
+  
+  // "proxy": "socks5://127.0.0.1:20172", //开本地singbox使用
+  // "proxy": "socks5://192.168.15.1:1070, //开rax3000m路由passwall使用
+  "tgPic": "true"//tgsou 图片显示与否
+}
+
+
