@@ -74,7 +74,7 @@
 		},
 		{
 			"key": "csp_PanShareAli",
-			"name": "🆘阿里┃[个人盘]",
+			"name": "🆘阿里┃网盘",
 			"type": 3,
 			"api": "csp_PanShareAli",
 			"searchable": 1,
@@ -127,7 +127,7 @@
 		},
 		{
 			"key": "csp_PanShareThunder",
-			"name": "🆘迅雷┃[个人盘]",
+			"name": "🆘迅雷┃网盘",
 			"type": 3,
 			"api": "csp_PanShareThunder",
 			"searchable": 1,
@@ -141,7 +141,7 @@
 		},
 		{
 			"key": "csp_PanShare115",
-			"name": "🆘115┃[个人盘]",
+			"name": "🆘115┃网盘",
 			"type": 3,
 			"api": "csp_PanShare115",
 			"searchable": 1,
@@ -155,7 +155,7 @@
 		},
 		{
 			"key": "csp_PanShareGy",
-			"name": "🆘光鸭┃[个人盘]",
+			"name": "🆘光鸭┃网盘",
 			"type": 3,
 			"api": "csp_PanShareGy",
 			"searchable": 0,
