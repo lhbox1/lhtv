@@ -44,7 +44,7 @@
 			"changeable": 1,
 			"timeout": 60,
 			"playerType": 2,
-			"ext": "./json/vox/alist.json"
+			"ext": "./json/alist.json"
 		},
 		{
 			"key": "csp_PanShareUC",
