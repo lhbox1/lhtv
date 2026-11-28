@@ -425,7 +425,7 @@
 			"name": "📡通用IPTV",
 			"type": 0,
 			"url": "https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/m3u/tv.m3u",
-			"playerType": 1,
+		//	"playerType": 1,
 			"epg": "https://epg.zsdc.eu.org/t.xml.gz",
 			"logo": "https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/{name}.png",
 			
@@ -435,7 +435,7 @@
 			"name": "📡浙江移动",
 			"type": 0,
 			"url": "https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/m3u/zjydtv.m3u",
-			"playerType": 1,
+		//	"playerType": 1,
 			"epg": "https://epg.zsdc.eu.org/t.xml.gz",
 			"logo": "https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/{name}.png",
 			"timeout": 5
@@ -446,7 +446,7 @@
 		{
 			"name": "📡网络收集",
 			"type": 0,
-			"playerType": 1,
+		//	"playerType": 1,
 			"url": "https://gh.09888888.xyz/raw.githubusercontent.com/jn950/live/main/tv/pllive.txt",
 			"epg": "https://epg.zsdc.eu.org/t.xml.gz",
 			"logo": "https://gh.09888888.xyz/raw.githubusercontent.com/jn950/live/main/tvlogo/{name}.png",
