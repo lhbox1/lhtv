@@ -14,14 +14,12 @@ DOMAIN-SUFFIX,moeyy.xyz
 DOMAIN-SUFFIX,nbsedu.com
 DOMAIN-SUFFIX,qingze-quick.top
 DOMAIN-SUFFIX,shouji.sogou.com
-DOMAIN-SUFFIX,lh.09888888.xyz
 DOMAIN-SUFFIX,right.com.cn
 
 
 
 DOMAIN-SUFFIX,nbsedu.com
-DOMAIN-SUFFIX,lh.09888888.xyz
-DOMAIN-SUFFIX,gh.09888888.xyz
+
 DOMAIN-SUFFIX,feimo.fun
 DOMAIN-SUFFIX,zhizhen8.click
 DOMAIN-SUFFIX,woog.nxog.eu.org
@@ -43,7 +41,7 @@ DOMAIN-SUFFIX,whbjswh.com
 DOMAIN-SUFFIX,hjzhencai.top
 
 
-DOMAIN-SUFFIX,api.cloudflare.com
+# DOMAIN-SUFFIX,api.cloudflare.com
 
 
 
