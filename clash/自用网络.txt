@@ -5,6 +5,10 @@ DOMAIN-KEYWORD,09666666
 
 
 ##
+DOMAIN-SUFFIX,mb6.top
+DOMAIN-SUFFIX,eu.org
+
+
 DOMAIN-SUFFIX,ntp1.aliyun.com
 DOMAIN-SUFFIX,ntp.tencent.com
 DOMAIN-SUFFIX,ntp.ntsc.ac.cn
