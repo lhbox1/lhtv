@@ -1,9 +1,15 @@
 ###
 # 代理补充列表
 
+# DOMAIN-SUFFIX,star2.cn
+
 
 # 域名后缀匹配
-# DOMAIN-SUFFIX,qichiyu.com
+DOMAIN-SUFFIX,qichiyu.com
+DOMAIN-SUFFIX,tdm.com.mo
+
+
+
 DOMAIN-SUFFIX,ippure.com
 
 # 域名关键字匹配
