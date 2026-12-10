@@ -39,7 +39,7 @@ http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232504/42330389.smi
 http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221232705/382070497.smil/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/CCTV17.png" group-title="央视频道",CCTV-17 农业农村
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236200/index.m3u8
-#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/CCTV4K.png" group-title="4K频道",CCTV-4K 超高清
+#EXTINF:-1 tvg-id="CCTV4K" tvg-name="CCTV4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/CCTV4K.png" group-title="4K - 频道",CCTV-4K 超高清
 http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229373/133380193.smil/index.m3u8?fmt=ts2hls
 #EXTINF:-1 tvg-name="凤凰中文" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/凤凰中文.png" group-title="卫视频道",凤凰中文
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236260/index.m3u8
@@ -109,21 +109,13 @@ http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236282/index.m3u8
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236173/index.m3u8
 #EXTINF:-1 tvg-id="newtv家庭剧场" tvg-name="newtv家庭剧场" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/NEWTV家庭剧场.png" group-title="数字频道",家庭剧场
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236206/index.m3u8
-#EXTINF:-1 tvg-name="都市剧场" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/都市剧场.png" group-title="数字频道",都市剧场
-http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229280/133380193.smil/index.m3u8?fmt=ts2hls
 
-#EXTINF:-1 tvg-id="newtv东北热剧" tvg-name="newtv东北热剧" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/NEWTV东北热剧.png" group-title="数字频道",东北热剧
-http://39.135.135.35:80/wh7f454c46tw1751026922_1159821621/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225741/index.m3u8?icpid=88888888&RTS=1554599523&from=1&hms_devid=691
-#EXTINF:-1 tvg-id="newtv海外剧场" tvg-name="newtv海外剧场" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/NEWTV海外剧场.png" group-title="数字频道",海外剧场
-http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225671/index.m3u8
-#EXTINF:-1 tvg-id="newtv精品大剧" tvg-name="newtv精品大剧" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/NEWTV精品大剧.png" group-title="数字频道",精品大剧
-http://ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221225670/index.m3u8
+
+
 #EXTINF:-1 tvg-id="古装剧场" tvg-name="古装剧场" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/NEWTV古装剧场.png" group-title="数字频道",古装剧场
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236240/index.m3u8
 
 
-#EXTINF:-1 tvg-name="重温经典" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/重温经典.png" group-title="数字频道",重温经典
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236436/1/index.m3u8?fmt=ts2hls
 
 #EXTINF:-1 tvg-name="精品体育" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/精品体育.png" group-title="数字频道",精品体育
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236300/index.m3u8
@@ -142,8 +134,7 @@ http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/32212300
 http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230052/index.m3u8
 #EXTINF:-1 tvg-name="IHOT爱历史" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/IHOT爱历史.png" group-title="数字频道",IHOT爱历史
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230100/index.m3u8
-#EXTINF:-1 tvg-name="爱悬疑"  tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/IHOT爱悬疑.png"  group-title="数字频道",爱悬疑
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230098/index.m3u8
+
 #EXTINF:-1 tvg-name="爱谍战"  tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/IHOT爱谍战.png"  group-title="数字频道",爱谍战
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221230092/index.m3u8
 #EXTINF:-1 tvg-name="IHOT爱赛车" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/IHOT爱赛车.png" group-title="数字频道",IHOT爱赛车
@@ -164,38 +155,23 @@ http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/32212283
 http://39.134.176.166/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229999/133380193.smil/index.m3u8?fmt=ts2hls?
 #EXTINF:-1 tvg-name="移动高清电视"  tvg-logo="https://live.zbds.top/logo/咪咕.png" group-title="数字频道",移动高清电视
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229434/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/CCTV4K.png" group-title="4K频道",CCTV-4K
+#EXTINF:-1 tvg-id="CCTV-4K" tvg-name="CCTV-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/CCTV4K.png" group-title="4K - 频道",CCTV-4K
 http://117.148.187.56/hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221229373/01.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="CCTV4K(备用)" tvg-name="CCTV4K(备用)" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/CCTV4K.png" group-title="4K频道",CCTV4K(备用)-4K
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236655/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="北京卫视-4K" tvg-name="北京卫视-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/北京卫视4K.png" group-title="4K频道",北京卫视-4K
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236659/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="深圳卫视-4K" tvg-name="深圳卫视-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/深圳卫视4K.png" group-title="4K频道",深圳卫视-4K
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236657/1/index.m3u8?fmt=ts2hls
-
-#EXTINF:-1 tvg-id="湖南卫视" tvg-name="湖南卫视" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/湖南卫视4K.png" group-title="4K频道",湖南卫视4K
-https://migu.188766.xyz/?migutoken=1bf40f8c3b125061b1ab6ece2b0f541d&id=%E6%B9%96%E5%8D%97%E5%8D%AB%E8%A7%864K&pp=1
-#EXTINF:-1 tvg-id="浙江卫视" tvg-name="浙江卫视" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/浙江卫视4K.png" group-title="4K频道",浙江卫视4K
-http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
-#EXTINF:-1 tvg-id="东方卫视" tvg-name="东方卫视" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/东方卫视4K.png" group-title="4K频道",东方卫视4K
-#EXTVLCOPT:referer=https://live.kankanews.com/
-#EXTVLCOPT:http-referer=https://live.kankanews.com/
-#KODIPROP:inputstream.adaptive.stream_headers=Referer=https://live.kankanews.com/
-https://migu.188766.xyz/?migutoken=27c896e83a3e3ba0e37ad6ca4a22a0dd&id=dfws&type=sz
 
 
-#EXTINF:-1 tvg-id="南国都市-4K" tvg-name="南国都市-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/南国都市-4K.png" group-title="4K频道",南国都市-4K
+
+
+
+
+#EXTINF:-1 tvg-id="南国都市-4K" tvg-name="南国都市-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/南国都市-4K.png" group-title="4K - 频道",南国都市-4K
 http://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=140110ae3d6c936a77f94c4f4d85b0d3&txTime=18d57929bd4
 
-#EXTINF:-1 tvg-id="CCTV16-4K" tvg-name="CCTV16-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/CCTV16-4K.png" group-title="4K频道",CCTV16-4K
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236716/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="广东卫视-4K" tvg-name="广东卫视-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/广东卫视4K.png" group-title="4K频道",广东卫视-4K
-http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236661/1/index.m3u8?fmt=ts2hls
-#EXTINF:-1 tvg-id="至瑧视界-4K" tvg-name="至瑧视界-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/至臻视界.png" group-title="4K频道",至瑧视界-4K
+
+#EXTINF:-1 tvg-id="至瑧视界-4K" tvg-name="至瑧视界-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/至臻视界.png" group-title="4K - 频道",至瑧视界-4K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235579/index.m3u8
-#EXTINF:-1 tvg-id="咪咕直播-4K" tvg-name="咪咕直播-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/咪视界.png" group-title="4K频道",咪咕直播-4K
+#EXTINF:-1 tvg-id="咪咕直播-4K" tvg-name="咪咕直播-4K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/咪视界.png" group-title="4K - 频道",咪咕直播-4K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221235583/index.m3u8
-#EXTINF:-1 tvg-id="移动咪咕-8K" tvg-name="移动咪咕-8K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/咪咕视频.png" group-title="4K频道",移动咪咕-8K
+#EXTINF:-1 tvg-id="移动咪咕-8K" tvg-name="移动咪咕-8K" tvg-logo="https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/咪咕视频.png" group-title="4K - 频道",移动咪咕-8K
 http://hwltc.tv.cdn.zj.chinamobile.com/PLTV/88888888/224/3221236545/index.m3u8?$7680x4320
 
 
