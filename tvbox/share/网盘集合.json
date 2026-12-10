@@ -44,31 +44,7 @@
     "share_name": "吞噬星空",
     "share_id": "d3a8d1ac7f88",
     "share_type":"quark"
-  },
-  
-  {
-    "share_index": "百度分享",
-    "share_name": "仙逆",
-    "share_id": "15fkqCppcbu1rn3deriDvHw",
-    "share_pwd": "erpe",
-    "share_type": "baidu"
-  },
-  {
-    "share_index": "百度分享",
-    "share_name": "斗破苍穹",
-    "share_id": "1z9XphVoyK2MGApO9jdeiOA",
-    "share_pwd": "f73d",
-    "share_type": "baidu"
-  },
-  
-  
-  
-  
-  {
-    "share_index": "百度分享",
-    "share_name": "凡人修仙传",
-    "share_id": "13BsGKvIveqpc40_5uvs3Bg",
-    "share_pwd": "4lc6",
-    "share_type": "baidu"
   }
+  
+  
 ]
