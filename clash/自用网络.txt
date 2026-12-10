@@ -9,11 +9,14 @@ DOMAIN-SUFFIX,mb6.top
 DOMAIN-SUFFIX,eu.org
 
 
+DOMAIN-SUFFIX,teamviewer.com
+
+
 DOMAIN-SUFFIX,ntp1.aliyun.com
 DOMAIN-SUFFIX,ntp.tencent.com
 DOMAIN-SUFFIX,ntp.ntsc.ac.cn
 DOMAIN-SUFFIX,yaohuo.me
-DOMAIN-SUFFIX,jsdelivr.net
+DOMAIN-SUFFIX,gcore.jsdelivr.net
 DOMAIN-SUFFIX,moeyy.xyz
 DOMAIN-SUFFIX,nbsedu.com
 DOMAIN-SUFFIX,qingze-quick.top
