@@ -424,7 +424,7 @@
 		{
 			"name": "📡通用IPTV",
 			"type": 0,
-			"url": "https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/m3u/tv.m3u",
+			"url": "https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/txt/iptv.txt",
 		//	"playerType": 1,
 			"epg": "https://epg.zsdc.eu.org/t.xml.gz",
 			"logo": "https://gh.09888888.xyz/raw.githubusercontent.com/lhbox1/lhtv/main/logo/{name}.png",
